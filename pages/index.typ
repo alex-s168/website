@@ -37,12 +37,12 @@
   Socials
   #tree-list(
     (level:1, body: link("https://matrix.to/#/"+people.alex.matrix)[ Matrix ]),
-    (level:1, body: [ #link("mailto:"+people.alex.mail)[ E-Mail ] (Yes, the mail server is finally back up again) ]),
+    (level:1, body: [ #link("mailto:"+people.alex.mail)[ E-Mail ] (yes, the mail server is finally back up again) ]),
     (level:1, body: context link(res-path()+"Alexander_Nutz.pgp")[PGP Key]),
     (level:1, body: link("https://codeberg.org/alex-s168")[ Codeberg ]),
     (level:1, body: link("https://x.com/alexn168")[ X.com ]),
     (level:1, body: [Discord: alex_s168 (checked rarely)]),
-    (level:1, body: link("https://github.com/alex-s168")[ GitHub ]),
+    (level:1, body: [ #link("https://github.com/alex-s168")[ GitHub ] (less active than codeberg) ]),
   )
   #br()
 
@@ -50,12 +50,13 @@
   #tree-list(
     (level:1, body: [Everyone deserves cryptography: new authentication system] ),
     (level:1, body: [ #link("https://vxcc.dev/webchapow_bench.html")[WebChaPow]: Memory-dependent Proof-of-Work prototype ]),
-    (level:1, body: [ Interaction Combinator hardware (soonTM) ]),
-    (level:1, body: [ Learning how to build a modern SMT solver (SMT-COMP 2027, I'm coming!) ]),
+    (level:1, body: [ Interaction Combinator hardware (soonerTM) ]),
+    (level:1, body: [ Fast modern hardware synthesis completely from scratch. How are we supposed to design hardware if we can't iterate quickly ]),
+    (level:1, body: [ Learning how to build a modern SMT solver (SMT-COMP 2027, I'm coming! Update: maybe 2028 instead...) ]),
     (level:1, body: [ Designing the perfect beginner-friendly&practical PL (there is gonna be a rant about this coming soon) ]),
     //(level:1, body: [ Electronics ]),
-    (level:1, body: [ #link("project-etc-nand.typ.desktop.html")[ etc-nand ]: #link("https://github.com/ETC-A/etca-spec/")[ ETC.A ] CPU from NAND gates ]),
     (level:1, body: [ #link("project-vxdp.typ.desktop.html")[vxdp]: low-cost high-reliability ethernet-compatible physical link ]),
+    (level:1, body: [ #link("project-etc-nand.typ.desktop.html")[ etc-nand ]: #link("https://github.com/ETC-A/etca-spec/")[ ETC.A ] CPU from NAND gates ]),
   )
   #br()
 
